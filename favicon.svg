@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b172a"/>
+      <stop offset="100%" stop-color="#05080f"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#b48318"/>
+      <stop offset="45%" stop-color="#fff4bd"/>
+      <stop offset="100%" stop-color="#d4af37"/>
+    </linearGradient>
+    <linearGradient id="blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <g transform="translate(9, 1) scale(0.96)">
+    <path d="M46 118 C14 96, 8 56, 36 16 C35 42, 42 58, 28 84 C36 68, 49 52, 46 34 C53 56, 48 88, 46 118 Z" fill="url(#blue)"/>
+    <path d="M52 38 C78 48, 86 68, 56 84 C38 94, 42 110, 62 120" stroke="url(#gold)" stroke-width="8" stroke-linecap="round" fill="none"/>
+    <path d="M84 42 C66 56, 44 66, 68 88 C84 102, 74 116, 54 122" stroke="url(#blue)" stroke-width="7" stroke-linecap="round" fill="none"/>
+    <line x1="56" y1="53" x2="76" y2="59" stroke="url(#gold)" stroke-width="3.6" stroke-linecap="round"/>
+    <line x1="52" y1="65" x2="73" y2="71" stroke="#38bdf8" stroke-width="3.2" stroke-linecap="round"/>
+    <line x1="53" y1="77" x2="72" y2="83" stroke="url(#gold)" stroke-width="3.6" stroke-linecap="round"/>
+    <polyline points="48,30 60,30 65,16 71,39 76,25 81,30 92,30" fill="none" stroke="#f5c542" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <g transform="translate(76, 6)">
+      <rect x="6" y="1" width="6.5" height="16.5" rx="1.8" fill="#2563eb"/>
+      <rect x="1" y="6" width="16.5" height="6.5" rx="1.8" fill="#2563eb"/>
+      <path d="M12 6 C16 1, 22 0, 24 3 C21 7, 16 8, 12 6 Z" fill="#f5c542"/>
+    </g>
+  </g>
+</svg>
